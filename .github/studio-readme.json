@@ -1,0 +1,17 @@
+{
+  "title": "Solidity Starter",
+  "description": "Solidity contract template repository built with Foundry.",
+  "navigation": {
+    "Quick start": "#quick-start",
+    "License": "#license",
+    "Support": "#support",
+    "Issues": "https://github.com/phenix3443/solidity-starter/issues"
+  },
+  "badges": [
+    {
+      "label": "License: MIT",
+      "url": "https://github.com/phenix3443/solidity-starter/blob/main/LICENSE",
+      "image": "https://img.shields.io/badge/license-MIT-blue"
+    }
+  ]
+}
